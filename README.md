@@ -2,7 +2,7 @@
 
 ![cover](docs/cover.webp)
 
-**[Play in the browser](https://www.filemon-portofolio.my.id/games/penjaga-kos.html)** | **[Download for Android](https://github.com/filemonmatthew-hub/penjaga-kos-berhantu/raw/main/PenjagaKosBerhantu.apk)** (Android 7+)
+**[Play on itch.io](https://dragoanza.itch.io/penjaga-kost-berhantu)** | **[Play on my site](https://www.filemon-portofolio.my.id/games/penjaga-kos.html)** | **[Download for Android](https://github.com/filemonmatthew-hub/penjaga-kos-berhantu/raw/main/PenjagaKosBerhantu.apk)** (Android 7+)
 
 A horror-comedy game about guarding an Indonesian boarding house (kos) at night through six CCTV cameras. Check who is really at the gate, spot what changed in each room, and keep the woman in white away from your guard post. The UI is in Indonesian.
 
