@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Penjaga Kos Berhantu</title>
+<meta name="claude:search" content="Game horor komedi berbahasa Indonesia. Pemain jadi penjaga malam kos, memantau enam kamera CCTV bergaya foto nyata, mengecek tamu di gerbang, menandai kejanggalan, dan mengusir kuntilanak selama lima malam.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e0b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@700&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+ <section id="layar" aria-label="Layar CCTV"><div id="feed"><canvas id="cv" width="1280" height="720"></canvas>
+  <div class="pos osd" id="nm"></div><div class="pos osd" id="jam"></div><div class="pos osd" id="rec"><i></i><span></span></div>
+  <div id="kabar" role="status"></div>
+  <div id="tamu" hidden><p id="ucap"></p><div><button class="tanya" id="tTanya">Tanya</button><button class="buka" id="tBuka">Bukakan</button><button class="usir" id="tUsir">Usir</button></div><div id="sabar" style="display:block"><b></b></div></div>
+  <div id="jeglek" hidden><h2>Jeglek! Listrik mati.</h2><button id="mcb">Naikkan MCB</button></div></div></section>
+ <aside id="sisi"><div id="stat"><div class="r g"><span id="sMalam"></span><span id="sGaji"></span></div><div><div class="r"><span>Nyali</span><span id="nTx"></span></div><div class="bar" id="nyali"><b></b></div></div><div><div class="r"><span>Aki senter</span><span id="aTx"></span></div><div class="bar" id="aki"><b></b></div></div></div>
+  <div id="cams"></div>
+  <div id="aksi"><button id="bSorot">Sorot lampu</button><button id="bPos">Jendela pos</button><button id="bBanding">Foto awal</button><button id="bBuku">Buku kos</button><button id="bHp">HP</button><button id="bSuara">Suara: nyala</button><button id="bJeda">Jeda</button></div></aside>
+</div>
+<div id="judul" class="lapis"><div><h1>Penjaga Kos Berhantu</h1><p>Lima malam, enam kamera, satu kamar yang nggak boleh dibuka. Cari tahu mana penghuni, mana yang cuma mirip.</p><div class="brs" id="jTbl"></div></div></div>
+<div id="kartu" class="lapis" hidden><div class="kertas" id="kIsi"></div></div>
+<div id="kaget" hidden></div>
+<script src="aset.js"></script><script src="data.js"></script><script src="musik.js"></script><script src="game.js"></script></body></html>

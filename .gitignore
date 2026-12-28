@@ -1,0 +1,4 @@
+*.keystore
+*.jks
+kspass.txt
+android/out/
