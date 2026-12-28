@@ -11,7 +11,7 @@ A horror-comedy game about guarding an Indonesian boarding house (kos) at night 
 - 29 anomalies to find across six cameras
 - Realistic scenes with a WebGL CCTV shader: lens distortion, noise, night vision, rain
 - Horror score generated in the browser with Web Audio, which tightens as the ghost gets closer
-- Online leaderboard for the endless mode (Supabase); the rest of the game works offline
+- Online leaderboard for the endless mode: optional Google login, one locked nickname per account (Supabase). Everything else works offline
 - Phones (portrait or landscape) and laptops. One HTML file, works offline
 
 Open `index.html` to play. Keyboard: 1 to 6 for cameras, 7 for the window, Space for the light, F to hold the original photo, B for the resident book, H for the phone.
